@@ -71,7 +71,7 @@ Reads all raw parquet files from bronze and writes cleaned parquet to `silver1/s
 
 ## How to run
 
-Run in this order after each ADF load:
+Import the `notebooks/` folder into a Databricks workspace (or clone this repo as a Git folder), update the storage paths, then run in this order after each ADF load:
 
 1. `01_silver`
 2. `02` to `05` (dimensions, any order)
